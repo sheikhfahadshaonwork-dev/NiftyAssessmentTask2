@@ -1,0 +1,5 @@
+bin/
+*csproj
+*sln
+obj/
+.vs/
